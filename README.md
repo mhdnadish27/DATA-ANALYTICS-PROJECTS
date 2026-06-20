@@ -25,4 +25,4 @@ This repository contains my Data Analytics projects created using Python and dat
 
 I am an Electrical Engineering student interested in Data Analytics, Networking, and IT Infrastructure technologies.
 
-GitHub: mhdnadish27
+GitHub: nadishmm
